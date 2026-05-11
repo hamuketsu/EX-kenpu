@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "EX KenPu",
+  "version": "1.03",
+  "description": "拳譜で保存したコンボをワンクリックで共有できるようになります",
+
+  "icons": {
+    "128": "icons/icon128.png"
+  },
+
+  "permissions": ["activeTab", "clipboardWrite"],
+  "host_permissions": ["https://kenpu.sf6kenpu.workers.dev/*"],
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "EX KenPu",
+
+    "default_icon": {
+      "128": "icons/icon128.png"
+    }
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["https://kenpu.sf6kenpu.workers.dev/*"],
+      "js": ["lz-string.min.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

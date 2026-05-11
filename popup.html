@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>KENPU Combo Share</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>
+    <img src="icons/icon128.png" alt="" aria-hidden="true">
+    <span>EX KENPU</span>
+  </h1>
+
+  <div class="field">
+    <div class="char-select" id="charSelectUi">
+      <select id="charSelect" class="native-select" tabindex="-1" aria-hidden="true"></select>
+      <button id="charTrigger" class="char-select__trigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+        <span id="charLabel"></span>
+        <span class="char-select__chevron" aria-hidden="true"></span>
+      </button>
+      <div id="charMenu" class="char-select__menu" role="listbox"></div>
+    </div>
+  </div>
+
+  <div class="field">
+    <input id="search" type="search" placeholder="コンボ名で検索">
+  </div>
+
+  <div class="toolbar">
+    <button id="selectAll" class="secondary small">全選択</button>
+    <button id="clearAll" class="secondary small">選択解除</button>
+  </div>
+
+  <div class="combo-list" id="comboList"></div>
+
+  <div class="actions">
+    <button id="share">共有リンクをコピー</button>
+    <button id="import" class="secondary">リンクから取り込む</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
