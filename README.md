@@ -14,3 +14,5 @@
 
 公式サイト: https://kenpu.sf6kenpu.workers.dev/
 
+拡張機能ウェブストアリンク : https://chromewebstore.google.com/detail/pjhdgfebidgciaaapngkpebkageiacdb
+
